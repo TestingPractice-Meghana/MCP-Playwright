@@ -1,0 +1,35 @@
+Create Playwright TypeScript Project:
+npm init playwright@latest
+Choose:
+TypeScript
+Tests folder: tests
+Git: Yes
+Install browsers: Yes
+
+Run basic test:
+npx playwright test
+
+MCP (Model Context Protocol) is NOT a normal npm package.
+
+It is:
+
+A way to connect AI tools (like ChatGPT / Claude Desktop / AI agents)
+To external tools like:
+Playwright
+GitHub
+File system
+APIs
+
+👉 Think of it like:
+
+MCP = “bridge between AI and your tools”
+
+
+Install MCP (Playwright MCP server setup):
+npm install @playwright/test
+npm install @modelcontextprotocol/server-playwright
+
+
+👉 Playwright = execution engine
+👉 MCP = tool interface layer
+👉 Zod = contract between AI and tool
